@@ -1,30 +1,108 @@
-Hi 👋 My name is Luke Fontana
-=============================
+# Luciano E. Fontana
 
-Fullstack Web Developer
------------------------
+### Full-Stack Developer & Software Architect
 
-* 🌍  I'm based in Argentina
-* 🖥️  See my portfolio at [https://lucianofontana.dev/](http://dynamo-crm.com)
-* ✉️  You can contact me at [lfontana@dsyr.com.ar](mailto:lfontana@dsyr.com.ar)
-* 🚀  I'm currently working on [Multiple implementations of custom CRM](http://dynamo-crm.com)
+I design and build business software, integrations and automation systems that solve real operational problems.
 
-### Skills
+My work sits at the intersection of software engineering, business processes and technical consulting. I usually take projects from an ambiguous business requirement to a maintainable production system.
 
+Based in Buenos Aires, Argentina. Available for remote projects and international teams.
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash.svg" width="36" height="36" alt="GNU Bash" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" /></a><a href="https://www.oracle.com/uk/index.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" width="36" height="36" alt="Oracle" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://uniswap.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/uniswap-colored.svg" width="36" height="36" alt="Uniswap" /></a><a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" width="36" height="36" alt="MetaMask" /></a><a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" width="36" height="36" alt="Ethereum" /></a><a href="https://polygon.technology/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/polygon-colored.svg" width="36" height="36" alt="Polygon" /></a><a href="https://wix.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wix-colored.svg" width="36" height="36" alt="Wix" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" width="36" height="36" alt="Wordpress" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a><a href="https://www.digitalocean.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/digitalocean-colored.svg" width="36" height="36" alt="Digital Ocean" /></a>
-</p>
+[Portfolio](https://lucianofontana.dev) · [LinkedIn](https://www.linkedin.com/in/lucianofontana/)
 
+## What I build
 
-### Socials
+* Custom CRM, ERP and operational management platforms
+* REST APIs and integrations between legacy and modern systems
+* WhatsApp automation, bots and human-in-the-loop workflows
+* Data synchronization, ETL processes and reporting dashboards
+* Applied AI agents integrated with real business processes
+* Modernization, security and performance improvements for existing applications
 
-<p align="left"> <a href="https://www.dev.to/lukefontana" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/lukefontana" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/lucianofontana/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/3357924/lfontana" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a> <a href="https://www.youtube.com/@mrararat" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </picture> </a></p>
+## Selected work
 
-### Badges
+### DynamoCRM
 
-<b>My GitHub Stats</b>
+A modular CRM and business application framework developed in PHP and MySQL.
 
-<a href="http://www.github.com/lukefontana"><img src="https://github-readme-streak-stats.herokuapp.com/?user=lukefontana&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+It has been adapted for multiple domains, including laboratory management, veterinary services, collections, inventory, sports organizations, membership management and internal operations.
 
-<a href="https://github.com/lukefontana" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukefontana&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+### FlashBot
+
+A WhatsApp automation ecosystem for customer service, notifications and transactional workflows.
+
+It combines messaging APIs, rule-based conversation flows, internal system integrations, campaign management and human operator escalation.
+
+### Integration platforms
+
+Systems for synchronizing products, inventory, suppliers and operational data between ERP platforms, e-commerce stores, CRM systems and third-party APIs.
+
+### Applied AI and automation
+
+LLM-powered workflows using intent classification, structured rules, intelligent caching and human escalation.
+
+The objective is not to add AI everywhere. It is to automate the part of the process where it produces a measurable operational benefit.
+
+## Core stack
+
+**Backend**
+
+`PHP 7/8` · `SlimPHP` · `Node.js` · `Python` · `FastAPI` · `C# / .NET`
+
+**Frontend**
+
+`JavaScript` · `React` · `jQuery` · `HTML5` · `CSS3` · `Bootstrap` · `Materialize`
+
+**Data**
+
+`MySQL` · `MariaDB` · `SQL Server` · `Oracle PL/SQL` · `PostgreSQL` · `Redis`
+
+**Architecture and operations**
+
+`REST APIs` · `Webhooks` · `OAuth 2.0` · `JWT` · `Docker` · `Linux` · `Apache` · `Nginx` · `Google Cloud`
+
+**Automation and AI**
+
+`LLM integrations` · `AI agents` · `n8n` · `WhatsApp APIs` · `Zoho APIs` · `Human-in-the-loop workflows`
+
+## Engineering approach
+
+I prefer pragmatic architecture over unnecessary complexity.
+
+My priorities are:
+
+* Clear module boundaries and responsibilities
+* APIs designed around actual use cases
+* Incremental delivery and measurable results
+* Automated tests for critical business behavior
+* Secure handling of authentication, sessions and data
+* Maintainable solutions that can evolve after the first release
+
+I am comfortable working with both greenfield products and legacy systems where changes must be introduced without disrupting production.
+
+## Public repositories
+
+Most of my production work is developed for clients and cannot be published because it contains proprietary business logic and integrations.
+
+Some public examples:
+
+* [MayDay Login for Neotel](https://github.com/lukefontana/mayday_login_neotel): Next.js authentication portal with domain-based service integration.
+* [Portech SMS API](https://github.com/lukefontana/API_SMS_PORTECH): PHP integration for sending SMS through Portech hardware gateways.
+* [MayDay Cloudflare Login](https://github.com/lukefontana/login-mayday-cloudflare): Authentication interface prepared for Cloudflare deployment.
+
+More project descriptions and case studies are available in my [portfolio](https://lucianofontana.dev).
+
+## Current interests
+
+* Software architecture for business platforms
+* API design and system integration
+* Applied AI with controlled human escalation
+* Modernizing PHP applications
+* Automation of repetitive operational processes
+* Security and performance in production systems
+
+## Contact
+
+I am available for remote software development, systems integration, technical consulting and product architecture.
+
+[Visit my portfolio](https://lucianofontana.dev) · [Connect on LinkedIn](https://www.linkedin.com/in/lucianofontana/)
