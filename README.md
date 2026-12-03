@@ -1,108 +1,116 @@
 # Luciano E. Fontana
 
-### Full-Stack Developer & Software Architect
+### AI Engineer · Forward Deployed Engineer · Full-Stack & Integrations
 
-I design and build business software, integrations and automation systems that solve real operational problems.
+Software engineer with **20+ years** of experience building business software, integrations and automation, now focused on **AI Engineering and Forward Deployed Engineering**: working close to the customer, understanding how the operation actually runs, and shipping AI systems that hold up in production.
 
-My work sits at the intersection of software engineering, business processes and technical consulting. I usually take projects from an ambiguous business requirement to a maintainable production system.
+I usually take projects from an ambiguous business requirement to a maintainable production system: discovery with non-technical stakeholders, architecture, build, deployment and long-term support.
 
-Based in Buenos Aires, Argentina. Available for remote projects and international teams.
+🎓 **Anyone AI Fellow** (AI Engineering, top 3% of LATAM applicants) · program ends January 2027
+📍 Buenos Aires, Argentina · open to remote work with international teams
 
 [Portfolio](https://lucianofontana.dev) · [LinkedIn](https://www.linkedin.com/in/lucianofontana/)
 
-## What I build
+---
 
-* Custom CRM, ERP and operational management platforms
-* REST APIs and integrations between legacy and modern systems
-* WhatsApp automation, bots and human-in-the-loop workflows
-* Data synchronization, ETL processes and reporting dashboards
-* Applied AI agents integrated with real business processes
-* Modernization, security and performance improvements for existing applications
+## AI in production
 
-## Selected work
+AI where it produces a measurable operational benefit, with deterministic code and humans in the loop where it matters.
 
-### DynamoCRM
+- **Gemini credit assistant:** the LLM classifies intent with structured outputs; identity checks and loan math run in deterministic PHP, so the model never computes money.
+- **Autonomous support agents (n8n + Zoho Desk):** intent classification, a rules engine, LLM response caching and structured escalation to human agents.
+- **Bot-to-human handoff:** FlashBot conversations move into Zoho Desk tickets enriched with customer and shipment context, so the operator never starts from zero.
+- **AI-assisted engineering:** I use Claude Code daily with agents and hooks, behind a safety net of tests, small reversible commits and versioned SQL with rollback scripts.
 
-A modular CRM and business application framework developed in PHP and MySQL.
+## Anyone AI Fellowship
 
-It has been adapted for multiple domains, including laboratory management, veterinary services, collections, inventory, sports organizations, membership management and internal operations.
+Hands-on AI Engineering program covering LLMs, AI agents, evaluation and deployment of AI systems.
 
-### FlashBot
+- **Assignment 1, AI-assisted refactor of PrettyTable (Python 3.13):** locked a 338-test baseline first, then refactored in small, separately committed steps validated with `pytest`, `mypy` and `Ruff`, using Claude Code with agents and hooks.
 
-A WhatsApp automation ecosystem for customer service, notifications and transactional workflows.
+## Products I build and run
 
-It combines messaging APIs, rule-based conversation flows, internal system integrations, campaign management and human operator escalation.
+### FlashBot: WhatsApp automation platform
 
-### Integration platforms
+In production for logistics, retail and e-commerce clients.
 
-Systems for synchronizing products, inventory, suppliers and operational data between ERP platforms, e-commerce stores, CRM systems and third-party APIs.
+- Campaigns over the **Meta WhatsApp Cloud API**, with a rules engine that reacts to interactive replies
+- Async workers, webhooks, multi-provider routing and opt-out compliance
+- Multi-tenant admin panels per client (campaigns, batches, templates, rates, users)
+- Live API reporting dashboards: today vs. yesterday at the same hour, hourly and daily trends
+- Mobile-first admin UI: one shared layer turns every DataTable into responsive cards
 
-### Applied AI and automation
+### DynamoCRM: modular business platform (since 2014)
 
-LLM-powered workflows using intent classification, structured rules, intelligent caching and human escalation.
+A modular CRM and business application core in PHP and MySQL, with shared users, roles, reporting and integrations, adapted to many verticals:
 
-The objective is not to add AI everywhere. It is to automate the part of the process where it produces a measurable operational benefit.
+- Clinical and research labs, including QR sample tracking for INTA
+- Retail, POS and store management
+- Collections and payment portals
+- HR, mutual-aid organizations and membership management
+- Veterinary clinics, sports clubs and player management
+- Port operations, with checklists and operational alerts
+
+### Integration and data platforms
+
+- **MultiSync:** price scrapers and sync processes that compare supplier data against an ERP and keep e-commerce catalogs with thousands of SKUs up to date
+- REST APIs and middleware between ERPs, PrestaShop, CRMs, Zoho, Botmaker and banking and identity services
+- Payment portals, authentication front ends and landing pages for financial and government clients
+- Microservices in **FastAPI** and **Node.js**
+
+## Experience
+
+**DS&R: Founder & Lead Engineer (AI, Integrations & SaaS)** · 2014 – present
+Forward-deployed work with client teams: on-site discovery, mapping real workflows, scoping, and owning solutions through architecture, build, deployment and support.
+
+**Equifax Veraz: Back-end Developer & Team Lead** · 2012 – 2016
+Led a 5-person team building PL/SQL data products and reports for financial and commercial clients. 2012 Productivity Recognition award.
 
 ## Core stack
 
-**Backend**
+**AI and automation**
+`LLM APIs (Claude, Gemini, OpenAI)` · `Structured outputs` · `AI agents` · `n8n` · `Claude Code` · `Human-in-the-loop workflows`
 
-`PHP 7/8` · `SlimPHP` · `Node.js` · `Python` · `FastAPI` · `C# / .NET`
+**Backend**
+`PHP 7/8` · `Laravel` · `SlimPHP` · `Python` · `FastAPI` · `Node.js` · `C# / .NET`
 
 **Frontend**
-
-`JavaScript` · `React` · `jQuery` · `HTML5` · `CSS3` · `Bootstrap` · `Materialize`
+`JavaScript` · `React` · `Next.js` · `jQuery` · `HTML5` · `CSS3` · `Bootstrap` · `Materialize`
 
 **Data**
+`MySQL` · `MariaDB` · `PostgreSQL` · `SQL Server` · `Oracle PL/SQL` · `Redis`
 
-`MySQL` · `MariaDB` · `SQL Server` · `Oracle PL/SQL` · `PostgreSQL` · `Redis`
+**Integrations**
+`REST APIs` · `Webhooks` · `Meta WhatsApp Cloud API` · `Zoho Desk API` · `OAuth 2.0` · `JWT`
 
-**Architecture and operations**
-
-`REST APIs` · `Webhooks` · `OAuth 2.0` · `JWT` · `Docker` · `Linux` · `Apache` · `Nginx` · `Google Cloud`
-
-**Automation and AI**
-
-`LLM integrations` · `AI agents` · `n8n` · `WhatsApp APIs` · `Zoho APIs` · `Human-in-the-loop workflows`
+**Operations and quality**
+`Linux` · `Apache` · `Nginx` · `Docker` · `Google Cloud` · `Cloudflare` · `Git` · `pytest` · `mypy` · `Ruff`
 
 ## Engineering approach
 
-I prefer pragmatic architecture over unnecessary complexity.
-
-My priorities are:
-
-* Clear module boundaries and responsibilities
-* APIs designed around actual use cases
-* Incremental delivery and measurable results
-* Automated tests for critical business behavior
-* Secure handling of authentication, sessions and data
-* Maintainable solutions that can evolve after the first release
-
-I am comfortable working with both greenfield products and legacy systems where changes must be introduced without disrupting production.
+- Pragmatic architecture over unnecessary complexity
+- LLMs for language, deterministic code for anything that must be exact
+- Tests and a baseline before refactoring; small commits that can be reverted on their own
+- Database changes as versioned SQL with a matching rollback script
+- Secure handling of authentication, sessions, secrets and data
+- Changes to legacy systems without disrupting production
 
 ## Public repositories
 
-Most of my production work is developed for clients and cannot be published because it contains proprietary business logic and integrations.
+Most of my production work is built for clients and stays private because it contains proprietary business logic and integrations. Some public examples:
 
-Some public examples:
+- [MayDay Login for Neotel](https://github.com/lukefontana/mayday_login_neotel): Next.js authentication portal with domain-based service integration
+- [Portech SMS API](https://github.com/lukefontana/API_SMS_PORTECH): PHP integration for sending SMS through Portech hardware gateways
+- [MayDay Cloudflare Login](https://github.com/lukefontana/login-mayday-cloudflare): authentication interface prepared for Cloudflare deployment
 
-* [MayDay Login for Neotel](https://github.com/lukefontana/mayday_login_neotel): Next.js authentication portal with domain-based service integration.
-* [Portech SMS API](https://github.com/lukefontana/API_SMS_PORTECH): PHP integration for sending SMS through Portech hardware gateways.
-* [MayDay Cloudflare Login](https://github.com/lukefontana/login-mayday-cloudflare): Authentication interface prepared for Cloudflare deployment.
+## Education and certifications
 
-More project descriptions and case studies are available in my [portfolio](https://lucianofontana.dev).
-
-## Current interests
-
-* Software architecture for business platforms
-* API design and system integration
-* Applied AI with controlled human escalation
-* Modernizing PHP applications
-* Automation of repetitive operational processes
-* Security and performance in production systems
+- **Anyone AI**: AI Engineering Fellowship (in progress, ends January 2027)
+- **MITx (edX)**: Introduction to Computer Science and Programming Using Python (2024)
+- **UTN Buenos Aires**: PHP & MySQL Advanced (2015)
 
 ## Contact
 
-I am available for remote software development, systems integration, technical consulting and product architecture.
+Available for AI engineering, forward-deployed and solutions roles, systems integration and technical consulting.
 
 [Visit my portfolio](https://lucianofontana.dev) · [Connect on LinkedIn](https://www.linkedin.com/in/lucianofontana/)
